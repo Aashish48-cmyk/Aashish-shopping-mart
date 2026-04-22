@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aashish Mart – Nepal's Favourite Shop</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+        🚚 Free delivery across Nepal on orders above <span>Rs. 1500</span> &nbsp;|&nbsp; 📞 <span>+977-1-2345678</span>
+        &nbsp;|&nbsp; 🇳🇵 Proudly Nepali
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a class="logo" href="#">Aashish<span>Mart</span></a>
+        <ul class="nav-links">
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#tips">Tips</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search products..." />
+                <span>🔍</span>
+            </div>
+            <button class="cart-btn" id="cartBtn">🛒 Cart <span id="cartCount">0</span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🇳🇵 Nepal's #1 Online Store</div>
+            <h1>Shop <em>Everything</em><br>You Love</h1>
+            <p>Watches, clothes, shoes, gadgets, beauty & more —<br>delivered right to your door across Nepal.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn-primary">Shop Now →</a>
+                <a href="#offers" class="btn-outline">View Offers</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><strong>500+</strong><span>Products</span></div>
+            <div class="stat"><strong>10K+</strong><span>Customers</span></div>
+            <div class="stat"><strong>77</strong><span>Districts</span></div>
+            <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+        <div class="section-header">
+            <span class="tag">Browse By Category</span>
+            <h2>What Are You Looking For?</h2>
+            <p>Click any category to filter products instantly.</p>
+        </div>
+        <div class="categories-grid">
+            <button class="cat-card active" data-filter="all">
+                <div class="cat-img" style="background:linear-gradient(135deg,#1a1a1a,#444)">🛍️</div>
+                <div class="cat-info">
+                    <h3>All Items</h3>
+                    <p>20+ products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="watches">
+                <div class="cat-img" style="background:linear-gradient(135deg,#1a1a2e,#16213e)">⌚</div>
+                <div class="cat-info">
+                    <h3>Watches</h3>
+                    <p>4 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="clothes">
+                <div class="cat-img" style="background:linear-gradient(135deg,#2c3e50,#3498db)">👔</div>
+                <div class="cat-info">
+                    <h3>Clothing</h3>
+                    <p>5 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="shoes">
+                <div class="cat-img" style="background:linear-gradient(135deg,#6c3483,#9b59b6)">👟</div>
+                <div class="cat-info">
+                    <h3>Shoes</h3>
+                    <p>4 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="bags">
+                <div class="cat-img" style="background:linear-gradient(135deg,#784212,#d35400)">👜</div>
+                <div class="cat-info">
+                    <h3>Bags</h3>
+                    <p>3 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="electronics">
+                <div class="cat-img" style="background:linear-gradient(135deg,#1a5276,#2980b9)">📱</div>
+                <div class="cat-info">
+                    <h3>Electronics</h3>
+                    <p>4 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="beauty">
+                <div class="cat-img" style="background:linear-gradient(135deg,#922b21,#e74c3c)">💄</div>
+                <div class="cat-info">
+                    <h3>Beauty</h3>
+                    <p>3 products</p>
+                </div>
+            </button>
+            <button class="cat-card" data-filter="sports">
+                <div class="cat-img" style="background:linear-gradient(135deg,#1e8449,#27ae60)">⚽</div>
+                <div class="cat-info">
+                    <h3>Sports</h3>
+                    <p>3 products</p>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="products">
+        <div class="section-header">
+            <span class="tag">Our Collection</span>
+            <h2>Featured Products</h2>
+            <p>20+ handpicked products with fast Nepal-wide delivery.</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+
+            <!-- WATCHES -->
+            <div class="product-card" data-category="watches">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+                        alt="Classic Watch" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⌚ Watches</div>
+                    <div class="product-name">Classic Analog Gold Watch</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,400</span><span class="price-was">Rs.
+                            3,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="watches">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=400&h=300&fit=crop"
+                        alt="Smart Watch" loading="lazy" />
+                    <div class="discount-tag">-15%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⌚ Watches</div>
+                    <div class="product-name">Smart Fitness Watch Black</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 4,250</span><span class="price-was">Rs.
+                            5,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="watches">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=400&h=300&fit=crop"
+                        alt="Luxury Watch" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⌚ Watches</div>
+                    <div class="product-name">Luxury Steel Chronograph</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 7,800</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="watches">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=400&h=300&fit=crop"
+                        alt="Minimalist Watch" loading="lazy" />
+                    <div class="discount-tag">-25%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⌚ Watches</div>
+                    <div class="product-name">Minimalist White Dial Watch</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,875</span><span class="price-was">Rs.
+                            2,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- CLOTHES -->
+            <div class="product-card" data-category="clothes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop"
+                        alt="White T-Shirt" loading="lazy" />
+                    <div class="discount-tag">-10%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👔 Clothing</div>
+                    <div class="product-name">Premium White Cotton T-Shirt</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 720</span><span class="price-was">Rs.
+                            800</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clothes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop"
+                        alt="Jacket" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👔 Clothing</div>
+                    <div class="product-name">Men's Winter Puffer Jacket</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,800</span><span class="price-was">Rs.
+                            3,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clothes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop"
+                        alt="Jeans" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👔 Clothing</div>
+                    <div class="product-name">Classic Slim Fit Denim Jeans</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,650</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clothes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=300&fit=crop"
+                        alt="Women Dress" loading="lazy" />
+                    <div class="discount-tag">-30%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👔 Clothing</div>
+                    <div class="product-name">Women's Floral Summer Dress</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,400</span><span class="price-was">Rs.
+                            2,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clothes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&h=300&fit=crop"
+                        alt="Hoodie" loading="lazy" />
+                    <div class="discount-tag">-15%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👔 Clothing</div>
+                    <div class="product-name">Cozy Oversized Hoodie Grey</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,275</span><span class="price-was">Rs.
+                            1,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- SHOES -->
+            <div class="product-card" data-category="shoes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop"
+                        alt="Red Sneakers" loading="lazy" />
+                    <div class="discount-tag">-25%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👟 Shoes</div>
+                    <div class="product-name">Nike-Style Running Sneakers</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,625</span><span class="price-was">Rs.
+                            3,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="shoes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop"
+                        alt="White Shoes" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👟 Shoes</div>
+                    <div class="product-name">Clean White Casual Sneakers</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,200</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="shoes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400&h=300&fit=crop"
+                        alt="Boots" loading="lazy" />
+                    <div class="discount-tag">-10%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👟 Shoes</div>
+                    <div class="product-name">Men's Leather Ankle Boots</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 3,150</span><span class="price-was">Rs.
+                            3,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="shoes">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1518894781321-630e638d0742?w=400&h=300&fit=crop"
+                        alt="Heels" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👟 Shoes</div>
+                    <div class="product-name">Women's Block Heel Sandals</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,600</span><span class="price-was">Rs.
+                            2,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- BAGS -->
+            <div class="product-card" data-category="bags">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop"
+                        alt="Handbag" loading="lazy" />
+                    <div class="discount-tag">-15%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👜 Bags</div>
+                    <div class="product-name">Women's Brown Leather Handbag</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,125</span><span class="price-was">Rs.
+                            2,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="bags">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop"
+                        alt="Backpack" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👜 Bags</div>
+                    <div class="product-name">Urban Travel Backpack 30L</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,800</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="bags">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=400&h=300&fit=crop"
+                        alt="Wallet" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">👜 Bags</div>
+                    <div class="product-name">Men's Slim Leather Wallet</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 640</span><span class="price-was">Rs.
+                            800</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- ELECTRONICS -->
+            <div class="product-card" data-category="electronics">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+                        alt="Headphones" loading="lazy" />
+                    <div class="discount-tag">-30%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">📱 Electronics</div>
+                    <div class="product-name">Wireless Over-Ear Headphones</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,100</span><span class="price-was">Rs.
+                            3,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="electronics">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop"
+                        alt="Sunglasses" loading="lazy" />
+                    <div class="discount-tag">-10%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">📱 Electronics</div>
+                    <div class="product-name">UV400 Polarized Sunglasses</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,350</span><span class="price-was">Rs.
+                            1,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="electronics">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&h=300&fit=crop"
+                        alt="Earbuds" loading="lazy" />
+                    <div class="discount-tag">-25%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">📱 Electronics</div>
+                    <div class="product-name">True Wireless Earbuds Pro</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,875</span><span class="price-was">Rs.
+                            2,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="electronics">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=300&fit=crop"
+                        alt="Fitness Tracker" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">📱 Electronics</div>
+                    <div class="product-name">Sports Fitness Tracker Band</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,600</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- BEAUTY -->
+            <div class="product-card" data-category="beauty">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=300&fit=crop"
+                        alt="Makeup" loading="lazy" />
+                    <div class="discount-tag">-15%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">💄 Beauty</div>
+                    <div class="product-name">Full Face Makeup Kit Set</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,700</span><span class="price-was">Rs.
+                            2,000</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="beauty">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=300&fit=crop"
+                        alt="Skincare" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">💄 Beauty</div>
+                    <div class="product-name">Hydrating Vitamin C Serum</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,200</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="beauty">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1619451334792-150fd785ee74?w=400&h=300&fit=crop"
+                        alt="Perfume" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">💄 Beauty</div>
+                    <div class="product-name">Luxury Fragrance Perfume 50ml</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,960</span><span class="price-was">Rs.
+                            2,450</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- SPORTS -->
+            <div class="product-card" data-category="sports">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop"
+                        alt="Yoga Mat" loading="lazy" />
+                    <div class="discount-tag">-10%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⚽ Sports</div>
+                    <div class="product-name">Non-Slip Yoga & Gym Mat</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 1,350</span><span class="price-was">Rs.
+                            1,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sports">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400&h=300&fit=crop"
+                        alt="Football" loading="lazy" />
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⚽ Sports</div>
+                    <div class="product-name">Official Size 5 Football</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="product-price"><span class="price-now">Rs. 950</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sports">
+                <div class="product-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1556906781-9a412961a28c?w=400&h=300&fit=crop"
+                        alt="Sports Shoes" loading="lazy" />
+                    <div class="discount-tag">-20%</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-cat">⚽ Sports</div>
+                    <div class="product-name">Pro Running Sports Shoes</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="product-price"><span class="price-now">Rs. 2,800</span><span class="price-was">Rs.
+                            3,500</span></div>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+        <div id="noResults" style="display:none; text-align:center; padding:40px; color:#888; font-size:1.1rem;">No
+            products found 😕</div>
+    </section>
+
+    <!-- TIPS -->
+    <section class="section tips-section" id="tips">
+        <div class="section-header">
+            <span class="tag" style="color:var(--gold)">Tips & Tricks</span>
+            <h2>Smart Shopping Guide</h2>
+            <p>Get the most out of your Aashish Mart experience.</p>
+        </div>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-icon">⌚</div>
+                <h3>Buying a Watch?</h3>
+                <p>Check the movement type — Quartz is affordable and accurate. Mechanical is luxury. Always check water
+                    resistance rating before buying.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">👔</div>
+                <h3>Picking Clothes</h3>
+                <p>Always check the size chart. For shirts, measure your chest. For pants, measure waist and inseam.
+                    When in doubt, size up!</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">👟</div>
+                <h3>Choosing Shoes</h3>
+                <p>Order shoes in the evening — feet swell during the day. If between sizes, go half a size up. Read
+                    reviews on sizing first.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">💰</div>
+                <h3>Save More</h3>
+                <p>Combine orders to hit the Rs. 1500 free delivery limit. Use promo code <strong>AASHISH10</strong> for
+                    10% off your first purchase!</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🎧</div>
+                <h3>Electronics Tips</h3>
+                <p>Always verify warranty cards are included. For phones, confirm Nepal 4G band compatibility before
+                    purchasing.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🌿</div>
+                <h3>Beauty Tips</h3>
+                <p>Know your skin type first. Dry? Go cream-based. Oily? Gel works best. Always do a patch test before
+                    using a new product.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFER BANNER -->
+    <section class="offer-banner" id="offers">
+        <h2>🎉 Special Launch Offer!</h2>
+        <p>Get 10% off your first order at Aashish Mart. Use the code below at checkout:</p>
+        <div class="offer-code">AASHISH10</div>
+        <br />
+        <a href="#products" class="btn-primary" style="display:inline-block; margin-top:12px;">Shop & Save Now →</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-header">
+            <span class="tag">Get In Touch</span>
+            <h2>Contact Us</h2>
+            <p>We're here to help! Reach out anytime.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Visit or Call Us</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Aashish Mart, New Road, Kathmandu-01<br>Bagmati Province, Nepal</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+977-1-2345678<br>+977-9800000001</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@aashishmart.com.np</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <h4>Business Hours</h4>
+                        <p>Sun–Fri: 9:00 AM – 7:00 PM<br>Saturday: 10:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="contact-form">
+                    <input type="text" id="fname" placeholder="Your Full Name" />
+                    <input type="email" id="femail" placeholder="Your Email Address" />
+                    <input type="tel" id="fphone" placeholder="Your Phone Number" />
+                    <textarea id="fmsg" placeholder="Your message..."></textarea>
+                    <button id="sendBtn">Send Message 📨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">Aashish<span>Mart</span></div>
+        <p>Nepal's trusted multi-category online shop.</p>
+        <p>New Road, Kathmandu, Nepal &nbsp;|&nbsp; +977-1-2345678</p>
+        <div class="footer-links">
+            <a href="#">Home</a><a href="#categories">Categories</a><a href="#products">Products</a>
+            <a href="#tips">Tips</a><a href="#offers">Offers</a><a href="#contact">Contact</a>
+            <a href="#">Privacy Policy</a><a href="#">Return Policy</a>
+        </div>
+        <p class="footer-copy">© 2025 Aashish Mart. All rights reserved. Made with ❤️ in Nepal 🇳🇵</p>
+    </footer>
+
+    <!-- CART TOAST -->
+    <div class="toast" id="toast">✅ Added to cart!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
